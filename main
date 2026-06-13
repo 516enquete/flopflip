@@ -1,0 +1,14 @@
+0000000000000000000000000000000000000000 2246770e5ba37143aac652dce22b28453f9cff4f Replit Agent <agent@replit.com> 1780011451 +0000	commit (initial): Initial commit
+2246770e5ba37143aac652dce22b28453f9cff4f 24a69969dc773401975c16f81d34c925f20659cf Replit Agent <agent@replit.com> 1780604795 +0000	commit: Saved progress at the end of the loop
+24a69969dc773401975c16f81d34c925f20659cf dd064b19cf677b2829c0e0b87d2e33f4bbfae098 Replit Agent <agent@replit.com> 1780605326 +0000	commit: Add comprehensive anti-raid and moderation features to Discord bot
+dd064b19cf677b2829c0e0b87d2e33f4bbfae098 c08ece2a62b95ed9dbcda0c2aecc299f39792ac3 Replit Agent <agent@replit.com> 1780605766 +0000	commit: Add reinforced anti-raid and automatic restoration systems
+c08ece2a62b95ed9dbcda0c2aecc299f39792ac3 15795221724929dafdaeeb09424e26a1fb30a7b9 Replit Agent <agent@replit.com> 1780606021 +0000	commit: Add owner bypass and server welcome message
+15795221724929dafdaeeb09424e26a1fb30a7b9 1974fc031f51762d8e44bc9d664ec17041b2716f Replit Agent <agent@replit.com> 1780606533 +0000	commit: Enhance bot with advanced moderation and security features
+1974fc031f51762d8e44bc9d664ec17041b2716f bd7b0622c378ba1f44d450bfa378991c1eb4cd39 Replit Agent <agent@replit.com> 1780607075 +0000	commit: Enhance logging and anti-raid features with new commands and detailed event tracking
+bd7b0622c378ba1f44d450bfa378991c1eb4cd39 30794b284bf5b25c00193670c4554c4ce25e7544 Replit Agent <agent@replit.com> 1780607470 +0000	commit: Update logging system to capture all server events without emojis
+30794b284bf5b25c00193670c4554c4ce25e7544 e69631dfd237452534eec41c24bf8622b6661fb1 Replit Agent <agent@replit.com> 1780670122 +0000	commit: Add comprehensive logging and anti-raid features to the bot
+e69631dfd237452534eec41c24bf8622b6661fb1 439091cec507a57694172cf7892d81f1c2cde1cc Replit Agent <agent@replit.com> 1780670512 +0000	commit: Add autonomous uptime and welcome channel features for the bot
+439091cec507a57694172cf7892d81f1c2cde1cc 75aef24065b5e647a42dadb4016aa9b441753291 Replit Agent <agent@replit.com> 1780670716 +0000	commit: Add separate channel configuration for server boosts
+75aef24065b5e647a42dadb4016aa9b441753291 5284516189d8a17467ea468b3cef0ee77d655017 Replit Agent <agent@replit.com> 1780671140 +0000	commit: Add ability to simulate boost messages for testing
+5284516189d8a17467ea468b3cef0ee77d655017 f6dcc729e7a94852c9d8092d0c6c56432d197422 Replit Agent <agent@replit.com> 1780671497 +0000	commit: Add ghostping command and change welcome message format
+f6dcc729e7a94852c9d8092d0c6c56432d197422 03d11ccc9a305e5cfefee0327ea85e301b063c83 Replit Agent <agent@replit.com> 1780671725 +0000	commit: Add repeating ghostping functionality with scheduling options

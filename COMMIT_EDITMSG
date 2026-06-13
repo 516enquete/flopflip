@@ -1,0 +1,9 @@
+Add repeating ghostping functionality with scheduling options
+
+Implement recurring ghostping commands with support for hourly, daily, and custom intervals, along with stop and list functionalities.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 8eb906d6-7934-43d1-a236-ac32c1ce302d
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: b92f8ade-369b-4292-9bb6-f0db4cb4c2ae
+Replit-Helium-Checkpoint-Created: true
